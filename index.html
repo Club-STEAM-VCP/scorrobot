@@ -1,362 +1,488 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--Encabezado de la página-->
-    <title>scorrobot</title>
-
-    <!--Estilo de la página web-->
-    <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/personalized.css">
-</head>
-
-<!--
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <!--Encabezado de la página-->
+  <title>
+   scorrobot
+  </title>
+  <!--Estilo de la página web-->
+  <link href="styles/style.css" rel="stylesheet"/>
+  <link href="styles/personalized.css" rel="stylesheet"/>
+ </head>
+ <!--
 Dentro del body va a ir la estructura de nuestra página web.
 Header es el encabezado
 Mientras cada div es una sección de información.
 Footer es la base de la web.
 -->
-<body>
-    <!--Encabezado base-->
-    <header>
-        <!--Logo con redirección-->
-        <a href="https://kiki2010.github.io/clubsteamvcp/">
-            <img src="assets/style/logo.jpg" alt="Club STEAM">
-        </a>
-
-        <!--Título-->
-        <h2>scorrobot</h2>
-
-        <!--Navegar entre secciones-->
-        <nav>
-            <a href="#intro">Inicio</a>
-            <a href="#01">Idea</a>
-            <a href="#02">Funcionamiento</a>
-            <a href="#03">Materiales</a>
-            <a href="#04">Tutorial</a>
-            <a href="#05">Galería</a>
-            <a href="#06">Código</a>
-            <a href="#07">Aprendizaje</a>
-            <a href="#08">Mejoras</a>
-        </nav>
-    </header>
-    
-    <!--Intro del proyecto-->
-    <section id="intro">
-        <!--Foto principal del proyecto-->
-        <div class="intro-image">
-            <img src="assets/project/ft1.jpg" alt="Foto principal">
-        </div>
-
-        <!--Texto que acompaña-->
-        <div class="intro-text">
-            <h1>scorrobot</h1>
-            <p> es un escorpion robotico capaz de abrir y cerrar sus pinzas, ademas de mover su cola con agijon</p>
-            <p> Desarrollado por: Sofia Gudin</p>
-            <p> 12/12/2026</p>
-        </div>
-    </section>
-
-    <!--Sección 01 - Idea-->
-    <section id="01">
-        <!--Titulo de la sección-->
-        <div class="idea-title">
-            <p>01 - La Idea</p>
-        </div>
-
-        <!--Creamos un bloque de preguntas-->
-        <div class="idea-grid">
-            <div class="idea-card idea-origin">
-                <h3>Cómo surgió nuestra idea?</h3>
-                <p>surgio despues de un deseo de construir un robot propio</p>
-            </div>
-
-            <div class="idea-card idea-problem">
-                <h3>Qué queremos solucionar // Cambios queremos ver?</h3>
-                <p>por ahora quiero solucioar los movimientos sincroizados para lograr movimientos mas suaves</p>
-            </div>
-
-            <div class="idea-card idea-inspiration">
-                <h3>En qué nos inspiramos?</h3>
-                <p>me inspire en los robots aracnidos de internet</p>
-
-                <img src="assets/project/ft2.jpg" alt="Imagen de inspiración">
-            </div>
-        </div>
-    </section>
-
-        <!--Sección 02 - Funcionamiento-->
-    <section id="02">
-
-        <div class="function-title">
-            <p>02 - ¿Cómo funciona?</p>
-            <h2>funciona gracias a unos componentes especificos, un ESP32, 6 servomotores de los de 90g, 4 servomotores de metal, dos motores DC, etc</h2>
-        </div>
-
-        <!--Explicación general-->
-        <div class="function-description">
-            <h3>¿Qué hace nuestro proyecto?</h3>
-            <p>puede caminar (o eso se espera), tambien puede mover la cola y las pinzas</p>
-        </div>
-
-        <!--Etapas del funcionamiento-->
-        <div class="function-steps">
-            <div class="function-step">
-                <span>01</span>
-                <h3>Entrada</h3>
-                <p>se utilizan materiales faciles de conseguir: un ESP32, una protoboard, cables, dos motores DC, 10 servomotores (6 servos azules y 4 servos de metal) y mas</p>
-            </div>
-
-            <div class="function-step">
-                <span>02</span>
-                <h3>Proceso</h3>
-                <p>Aun esta en proceso</p>
-            </div>
-
-            <div class="function-step">
-                <span>03</span>
-                <h3>Resultado</h3>
-                <p>el objetivo final es que loge caminar</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!--Sección 03 - Materiales-->
-    <section id="03">
-        <div class="materials-title">
-            <p>03 - Materiales y herramientas</p>
-            <h2>¿Qué necesitamos para hacerlo?</h2>
-        </div>
-
-        <div class="materials-grid">
-
-            <!--Materiales físicos-->
-            <div class="materials-card">
-                <h3>Materiales</h3>
-                <p>Para construir el proyecto utilizamos componentes electrónicos y materiales fáciles de conseguir:</p>
-
-                <ul>
-                    <li>1 placa ESP32</li>
-                    <li>1 protoboard</li>
-                    <li>Cables Dupont para las conexiones</li>
-                    <li>2 motores DC</li>
-                    <li>10 servomotores (6 azules y 4 metálicos)</li>
-                    <li>1 controlador de servomotores PCA9685</li>
-                    <li>Fuente de alimentación</li>
-                    <li>Materiales para la estructura y el montaje</li>
-                </ul>
-            </div>
-
-            <!--Herramientas digitales-->
-            <div class="materials-card">
-                <h3>Herramientas digitales</h3>
-                <p>Para programar, configurar y controlar el proyecto utilizamos:</p>
-
-                <ul>
-                    <li>Arduino IDE</li>
-                    <li>Visual Studio Code</li>
-                    <li>Lenguaje de programación C++</li>
-                    <li>Bibliotecas para controlar motores y servomotores</li>
-                </ul>
-            </div>
-
-            <!--Recursos-->
-            <div class="materials-card">
-                <h3>Otros recursos</h3>
-                <p>También recurrimos a diferentes recursos para aprender y resolver problemas durante el desarrollo:</p>
-
-                <ul>
-                    <li>Documentación oficial de Espressif (ESP32)</li>
-                    <li>Documentación de Arduino</li>
-                    <li>Datasheets de los componentes electrónicos</li>
-                    <li>Tutoriales y proyectos de electrónica y robótica</li>
-                </ul>
-            </div>
-
-            <!--Imagen-->
-            <div class="materials-image">
-                <img src="assets/project/ft3.jpg" alt="Materiales y componentes utilizados en el proyecto">
-            </div>
-
-        </div>
-    </section>
-
-
-    <!--Sección 04 - Galería de imágenes-->
-    <section id="04">
-        <div class="gallery-title">
-            <p>04 - Nuestra galería</p>
-            <h2>¡Así fue nuestro proceso!</h2>
-            <p>Un recorrido visual por nuestro proyecto.</p>
-        </div>
-
-        <!--Galería de fotografías-->
-        <div class="gallery-grid">
-
-            <img src="assets/project/ft4.jpg" alt="Fotografía del proyecto">
-            <img src="assets/project/ft5.jpg" alt="Otra fotografía del proyecto">
-            <img src="assets/project/ft6.jpg" alt="Detalle del proyecto">
-            <img src="assets/project/ft7.jpg" alt="Equipo trabajando en el proyecto">
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 05 - Construcción paso a paso-->
-    <section id="05">
-        <div class="tutorial-title">
-            <p>05 - Construcción paso a paso</p>
-            <h2>¿Cómo lo hicimos?</h2>
-            <p>Esta sección la vamos a completar cuando este listo el proyecto</p>
-        </div>
-
-        <!--Paso 1-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">01</div>
-
-            <div class="tutorial-text">
-                <h3>Comenzamos</h3>
-                <p>Describan qué hicieron primero y cómo prepararon los materiales.</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft8.jpg" alt="Primer paso del proyecto">
-            </div>
-        </div>
-
-        <!--Paso 2-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">02</div>
-
-            <div class="tutorial-text">
-                <h3>Seguimos construyendo</h3>
-                <p>Expliquen cómo continuaron construyendo, diseñando o programando.</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft9.jpg" alt="Segundo paso del proyecto">
-            </div>
-        </div>
-
-        <!--Paso 3-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">03</div>
-
-            <div class="tutorial-text">
-                <h3>¡Lo terminamos!</h3>
-                <p>¿Qué ajustes realizamos? ¿Cómo comprobamos que todo funcionara?</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft10.jpg" alt="Proyecto terminado">
-            </div>
-        </div>
-
-    </section>
-
-
-    <!--Sección 06 - Código y archivos-->
-    <section id="06">
-        <div class="code-title">
-            <p>06 - Código y archivos</p>
-            <h2>Detrás de nuestro proyecto</h2>
-        </div>
-
-        <div class="code-content">
-
-            <div class="code-description">
-                <h3>¿Cómo lo programamos?</h3>
-                <p>Expliquen qué lenguajes, programas o plataformas utilizaron.</p>
-            </div>
-
-            <!--Fragmento de código de ejemplo-->
-            <div class="code-example">
-                <p>Un fragmento de nuestro código:</p>
-
-                <pre><code>// Escribimos aquí un ejemplo de nuestro código
+ <body>
+  <!--Encabezado base-->
+  <header>
+   <!--Logo con redirección-->
+   <a href="https://kiki2010.github.io/clubsteamvcp/">
+    <img alt="Club STEAM" src="assets/style/logo.jpg"/>
+   </a>
+   <!--Título-->
+   <h2>
+    scorrobot
+   </h2>
+   <!--Navegar entre secciones-->
+   <nav>
+    <a href="#intro">
+     Inicio
+    </a>
+    <a href="#01">
+     Idea
+    </a>
+    <a href="#02">
+     Funcionamiento
+    </a>
+    <a href="#03">
+     Materiales
+    </a>
+    <a href="#04">
+     Tutorial
+    </a>
+    <a href="#05">
+     Galer&iacute;a
+    </a>
+    <a href="#06">
+     C&oacute;digo
+    </a>
+    <a href="#07">
+     Aprendizaje
+    </a>
+    <a href="#08">
+     Mejoras
+    </a>
+   </nav>
+  </header>
+  <!--Intro del proyecto-->
+  <section id="intro">
+   <!--Foto principal del proyecto-->
+   <div class="intro-image">
+    <img alt="Foto principal" src="assets/project/ft1.jpg"/>
+   </div>
+   <!--Texto que acompaña-->
+   <div class="intro-text">
+    <h1>
+     scorrobot
+    </h1>
+    <p>
+     es un escorpion robotico capaz de abrir y cerrar sus pinzas, ademas de mover su cola con agijon
+    </p>
+    <p>
+     Desarrollado por: Sofia Gudin
+    </p>
+    <p>
+     12/12/2026
+    </p>
+   </div>
+  </section>
+  <!--Sección 01 - Idea-->
+  <section id="01">
+   <!--Titulo de la sección-->
+   <div class="idea-title">
+    <p>
+     01 - La Idea
+    </p>
+   </div>
+   <!--Creamos un bloque de preguntas-->
+   <div class="idea-grid">
+    <div class="idea-card idea-origin">
+     <h3>
+      C&oacute;mo surgi&oacute; nuestra idea?
+     </h3>
+     <p>
+      surgio despues de un deseo de construir un robot propio
+     </p>
+    </div>
+    <div class="idea-card idea-problem">
+     <h3>
+      Qu&eacute; queremos solucionar // Cambios queremos ver?
+     </h3>
+     <p>
+      por ahora quiero solucioar los movimientos sincroizados para lograr movimientos mas suaves
+     </p>
+    </div>
+    <div class="idea-card idea-inspiration">
+     <h3>
+      En qu&eacute; nos inspiramos?
+     </h3>
+     <p>
+      me inspire en los robots aracnidos de internet
+     </p>
+     <img alt="Imagen de inspiraci&oacute;n" src="assets/project/ft2.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!--Sección 02 - Funcionamiento-->
+  <section id="02">
+   <div class="function-title">
+    <p>
+     02 - &iquest;C&oacute;mo funciona?
+    </p>
+    <h2>
+     funciona gracias a unos componentes especificos, un ESP32, 6 servomotores de los de 90g, 4 servomotores de metal, dos motores DC, etc
+    </h2>
+   </div>
+   <!--Explicación general-->
+   <div class="function-description">
+    <h3>
+     &iquest;Qu&eacute; hace nuestro proyecto?
+    </h3>
+    <p>
+     puede caminar (o eso se espera), tambien puede mover la cola y las pinzas
+    </p>
+   </div>
+   <!--Etapas del funcionamiento-->
+   <div class="function-steps">
+    <div class="function-step">
+     <span>
+      01
+     </span>
+     <h3>
+      Entrada
+     </h3>
+     <p>
+      se utilizan materiales faciles de conseguir: un ESP32, una protoboard, cables, dos motores DC, 10 servomotores (6 servos azules y 4 servos de metal) y mas
+     </p>
+    </div>
+    <div class="function-step">
+     <span>
+      02
+     </span>
+     <h3>
+      Proceso
+     </h3>
+     <p>
+      Aun esta en proceso
+     </p>
+    </div>
+    <div class="function-step">
+     <span>
+      03
+     </span>
+     <h3>
+      Resultado
+     </h3>
+     <p>
+      el objetivo final es que loge caminar
+     </p>
+    </div>
+   </div>
+  </section>
+  <!--Sección 03 - Materiales-->
+  <section id="03">
+   <div class="materials-title">
+    <p>
+     03 - Materiales y herramientas
+    </p>
+    <h2>
+     &iquest;Qu&eacute; necesitamos para hacerlo?
+    </h2>
+   </div>
+   <div class="materials-grid">
+    <!--Materiales físicos-->
+    <div class="materials-card">
+     <h3>
+      Materiales
+     </h3>
+     <p>
+      Para construir el proyecto utilizamos componentes electr&oacute;nicos y materiales f&aacute;ciles de conseguir:
+     </p>
+     <ul>
+      <li>
+       1 placa ESP32
+      </li>
+      <li>
+       1 protoboard
+      </li>
+      <li>
+       Cables Dupont para las conexiones
+      </li>
+      <li>
+       2 motores DC
+      </li>
+      <li>
+       10 servomotores (6 azules y 4 met&aacute;licos)
+      </li>
+      <li>
+       1 controlador de servomotores PCA9685
+      </li>
+      <li>
+       Fuente de alimentaci&oacute;n
+      </li>
+      <li>
+       Materiales para la estructura y el montaje
+      </li>
+     </ul>
+    </div>
+    <!--Herramientas digitales-->
+    <div class="materials-card">
+     <h3>
+      Herramientas digitales
+     </h3>
+     <p>
+      Para programar, configurar y controlar el proyecto utilizamos:
+     </p>
+     <ul>
+      <li>
+       Arduino IDE
+      </li>
+      <li>
+       Visual Studio Code
+      </li>
+      <li>
+       Lenguaje de programaci&oacute;n C++
+      </li>
+      <li>
+       Bibliotecas para controlar motores y servomotores
+      </li>
+     </ul>
+    </div>
+    <!--Recursos-->
+    <div class="materials-card">
+     <h3>
+      Otros recursos
+     </h3>
+     <p>
+      Tambi&eacute;n recurrimos a diferentes recursos para aprender y resolver problemas durante el desarrollo:
+     </p>
+     <ul>
+      <li>
+       Documentaci&oacute;n oficial de Espressif (ESP32)
+      </li>
+      <li>
+       Documentaci&oacute;n de Arduino
+      </li>
+      <li>
+       Datasheets de los componentes electr&oacute;nicos
+      </li>
+      <li>
+       Tutoriales y proyectos de electr&oacute;nica y rob&oacute;tica
+      </li>
+     </ul>
+    </div>
+    <!--Imagen-->
+    <div class="materials-image">
+     <img alt="Materiales y componentes utilizados en el proyecto" src="assets/project/ft3.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!--Sección 04 - Galería de imágenes-->
+  <section id="04">
+   <div class="gallery-title">
+    <p>
+     04 - Nuestra galer&iacute;a
+    </p>
+    <h2>
+     &iexcl;As&iacute; fue nuestro proceso!
+    </h2>
+    <p>
+     Un recorrido visual por nuestro proyecto.
+    </p>
+   </div>
+   <!--Galería de fotografías-->
+   <div class="gallery-grid">
+    <img alt="Fotograf&iacute;a del proyecto" src="assets/project/ft4.jpg"/>
+    <img alt="Otra fotograf&iacute;a del proyecto" src="assets/project/ft5.jpg"/>
+    <img alt="Detalle del proyecto" src="assets/project/ft6.jpg"/>
+    <img alt="Equipo trabajando en el proyecto" src="assets/project/ft7.jpg"/>
+   </div>
+  </section>
+  <!--Sección 05 - Construcción paso a paso-->
+  <section id="05">
+   <div class="tutorial-title">
+    <p>
+     05 - Construcci&oacute;n paso a paso
+    </p>
+    <h2>
+     &iquest;C&oacute;mo lo hicimos?
+    </h2>
+    <p>
+     Esta secci&oacute;n la vamos a completar cuando este listo el proyecto
+    </p>
+   </div>
+   <!--Paso 1-->
+   <div class="tutorial-step">
+    <div class="tutorial-number">
+     01
+    </div>
+    <div class="tutorial-text">
+     <h3>
+      Comenzamos
+     </h3>
+     <p>
+      Describan qu&eacute; hicieron primero y c&oacute;mo prepararon los materiales.
+     </p>
+    </div>
+    <div class="tutorial-image">
+     <img alt="Primer paso del proyecto" src="assets/project/ft8.jpg"/>
+    </div>
+   </div>
+   <!--Paso 2-->
+   <div class="tutorial-step">
+    <div class="tutorial-number">
+     02
+    </div>
+    <div class="tutorial-text">
+     <h3>
+      Seguimos construyendo
+     </h3>
+     <p>
+      Expliquen c&oacute;mo continuaron construyendo, dise&ntilde;ando o programando.
+     </p>
+    </div>
+    <div class="tutorial-image">
+     <img alt="Segundo paso del proyecto" src="assets/project/ft9.jpg"/>
+    </div>
+   </div>
+   <!--Paso 3-->
+   <div class="tutorial-step">
+    <div class="tutorial-number">
+     03
+    </div>
+    <div class="tutorial-text">
+     <h3>
+      &iexcl;Lo terminamos!
+     </h3>
+     <p>
+      &iquest;Qu&eacute; ajustes realizamos? &iquest;C&oacute;mo comprobamos que todo funcionara?
+     </p>
+    </div>
+    <div class="tutorial-image">
+     <img alt="Proyecto terminado" src="assets/project/ft10.jpg"/>
+    </div>
+   </div>
+  </section>
+  <!--Sección 06 - Código y archivos-->
+  <section id="06">
+   <div class="code-title">
+    <p>
+     06 - C&oacute;digo y archivos
+    </p>
+    <h2>
+     Detr&aacute;s de nuestro proyecto
+    </h2>
+    <p>
+     Lo vamos a completar cuando este listo el proyecto
+    </p>
+   </div>
+   <div class="code-content">
+    <div class="code-description">
+     <h3>
+      &iquest;C&oacute;mo lo programamos?
+     </h3>
+     <p>
+      Expliquen qu&eacute; lenguajes, programas o plataformas utilizaron.
+     </p>
+    </div>
+    <!--Fragmento de código de ejemplo-->
+    <div class="code-example">
+     <p>
+      Un fragmento de nuestro c&oacute;digo:
+     </p>
+     <pre><code>// Escribimos aqu&iacute; un ejemplo de nuestro c&oacute;digo
 
 void setup() {
-    // Configuración inicial
+    // Configuraci&oacute;n inicial
 }
 
 void loop() {
     // Instrucciones del proyecto
 }</code></pre>
-            </div>
-
-            <div class="code-links">
-                <h3>¿Dónde encontrar los archivos?</h3>
-                <p>Agreguen enlaces a repositorios, archivos o recursos.</p>
-
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                    Ver nuestro código
-                </a>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 07 - Aprendizaje-->
-    <section id="07">
-        <div class="learning-title">
-            <p>07 - Lo que aprendimos</p>
-            <h2>Mucho más que un proyecto</h2>
-        </div>
-
-        <div class="learning-content">
-            <h3>¿Qué aprendimos durante esta experiencia?</h3>
-            <p>¿Qué conocimientos nuevos adquirimos? ¿Qué herramientas aprendimos a utilizar?</p>
-            <h3>¿Qué habilidades desarrollamos?</h3>
-            <p>¿Aprendimos a programar, diseñar, trabajar en equipo o resolver problemas?</p>
-            <h3>¿Qué fue lo que más nos sorprendió?</h3>
-            <p>Compartan el descubrimiento o momento que más les llamó la atención.</p>
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 08 - Mejoras-->
-    <section id="08">
-        <div class="improvements-title">
-            <p>08 - Próximos desafíos</p>
-            <h2>Siempre podemos seguir mejorando</h2>
-        </div>
-
-        <div class="improvements-grid">
-            <div class="improvement-before">
-                <h3>¿Qué dificultades encontramos?</h3>
-                <p>¿Qué problemas aparecieron durante el desarrollo y cómo los resolvimos?</p>
-            </div>
-
-            <div class="improvement-after">
-                <h3>¿Qué podemos mejorar?</h3>
-                <p>¿Qué nuevas funciones, ideas o características nos gustaría agregar?</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!--Pie de la página-->
-    <footer>
-       <p>Creado por Kiki!</p>
-
-       <!--
+    </div>
+    <div class="code-links">
+     <h3>
+      &iquest;D&oacute;nde encontrar los archivos?
+     </h3>
+     <p>
+      Agreguen enlaces a repositorios, archivos o recursos.
+     </p>
+     <a href="https://github.com/" rel="noopener noreferrer" target="_blank">
+      Ver nuestro c&oacute;digo
+     </a>
+    </div>
+   </div>
+  </section>
+  <!--Sección 07 - Aprendizaje-->
+  <section id="07">
+   <div class="learning-title">
+    <p>
+     07 - Lo que aprendimos
+    </p>
+    <h2>
+     Mucho m&aacute;s que un proyecto
+    </h2>
+   </div>
+   <div class="learning-content">
+    <h3>
+     &iquest;Qu&eacute; aprendimos durante esta experiencia?
+    </h3>
+    <p>
+     &iquest;Qu&eacute; conocimientos nuevos adquirimos? &iquest;Qu&eacute; herramientas aprendimos a utilizar?
+    </p>
+    <h3>
+     &iquest;Qu&eacute; habilidades desarrollamos?
+    </h3>
+    <p>
+     &iquest;Aprendimos a programar, dise&ntilde;ar, trabajar en equipo o resolver problemas?
+    </p>
+    <h3>
+     &iquest;Qu&eacute; fue lo que m&aacute;s nos sorprendi&oacute;?
+    </h3>
+    <p>
+     Compartan el descubrimiento o momento que m&aacute;s les llam&oacute; la atenci&oacute;n.
+    </p>
+   </div>
+  </section>
+  <!--Sección 08 - Mejoras-->
+  <section id="08">
+   <div class="improvements-title">
+    <p>
+     08 - Pr&oacute;ximos desaf&iacute;os
+    </p>
+    <h2>
+     lograr que camine
+    </h2>
+   </div>
+   <div class="improvements-grid">
+    <div class="improvement-before">
+     <h3>
+      &iquest;Qu&eacute; dificultades encontramos?
+     </h3>
+     <p>
+      no funcionaba como se esperaba, pero ya fui mejorando el codigo y los componentes
+     </p>
+    </div>
+    <div class="improvement-after">
+     <h3>
+      &iquest;Qu&eacute; podemos mejorar?
+     </h3>
+     <p>
+      el codigo y la estructura
+     </p>
+    </div>
+   </div>
+  </section>
+  <!--Pie de la página-->
+  <footer>
+   <p>
+    Creado por Sofia Gudin
+   </p>
+   <!--
        IMPORTANTE, PONER LA FECHA CORRESPONDIENTE
        ASÍ CONOCEMOS LA ANTIGUEDAD DEL PROYECTO
        -->
-       <p>Diciembre 2026</p> 
-    </footer>
-
-    <!--JavaScript del proyecto-->
-    <script src="scripts/script.js"></script>
-</body>
-
+   <p>
+    Diciembre 2026
+   </p>
+  </footer>
+  <!--JavaScript del proyecto-->
+  <script src="scripts/script.js">
+  </script>
+ </body>
 </html>
