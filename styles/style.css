@@ -1,33 +1,37 @@
-
 /*
 ESTILOS GENERALES
 */
 
-/*Configuración de toda la página*/
+/* Configuración de toda la página */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #080817;
+    color: #e8e8ff;
 }
 
-/*Títulos*/
+/* Títulos */
 h1, h2, h3 {
     margin-top: 0;
+    color: #ffffff;
 }
 
-/*Párrafos*/
+/* Párrafos */
 p {
     line-height: 1.6;
+    color: #c5c5df;
 }
 
-/*Imágenes*/
+/* Imágenes */
 img {
     max-width: 100%;
     display: block;
 }
 
-/*Enlaces*/
+/* Enlaces */
 a {
     text-decoration: none;
+    transition: 0.3s ease;
 }
 
 
@@ -36,33 +40,40 @@ ENCABEZADO
 */
 
 header {
-    background-color: white;
+    background-color: #101025;
+    border-bottom: 1px solid #25254b;
 
-    /*Distribución de elementos*/
+    /* Distribución de elementos */
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-    /*Espaciado*/
+    /* Espaciado */
     padding: 15px;
 }
 
-/*Imagen del logo*/
+/* Imagen del logo */
 header img {
     width: 65px;
     height: auto;
 }
 
-/*Navegación*/
+/* Navegación */
 nav {
     display: flex;
     align-items: center;
     gap: 25px;
 }
 
-/*Enlaces del navegador*/
+/* Enlaces del navegador */
 nav a {
-    color: blue;
+    color: #00d9ff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff35c8;
+    text-shadow: 0 0 10px #ff35c8;
 }
 
 
@@ -71,10 +82,11 @@ PIE DE PÁGINA
 */
 
 footer {
-    background-color: white;
-    color: pink;
+    background-color: #101025;
+    color: #ff35c8;
     text-align: center;
     padding: 25px;
+    border-top: 1px solid #25254b;
 }
 
 
@@ -82,29 +94,40 @@ footer {
 ESTILOS GENERALES DE LAS SECCIONES
 */
 
-/*Espaciado general*/
+/* Espaciado general */
 section {
     padding: 40px;
 }
 
-/*Títulos de las secciones*/
+/* Títulos de las secciones */
 section h2 {
     margin-bottom: 20px;
+    color: #00d9ff;
+    text-shadow: 0 0 8px #00d9ff55;
 }
 
-/*Listas*/
+/* Listas */
 ul {
     padding-left: 20px;
     line-height: 1.8;
 }
 
-/*Fragmentos de código*/
+li {
+    color: #c5c5df;
+}
+
+/* Fragmentos de código */
 pre {
     overflow-x: auto;
     padding: 20px;
     border-radius: 10px;
+    background-color: #111127;
+    border: 1px solid #34346b;
+    color: #00d9ff;
 }
 
+/* Código */
 code {
     font-family: monospace;
+    color: #ff69d2;
 }

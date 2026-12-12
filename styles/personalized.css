@@ -1,4 +1,3 @@
-
 /*
 INTRODUCCIÓN
 Distribución en dos columnas con Flexbox
@@ -22,13 +21,13 @@ SECCIÓN 01 - LA IDEA
 Distribución BENTO con CSS Grid
 */
 
-/*Título*/
+/* Título */
 .idea-title {
     text-align: center;
     padding: 20px;
 }
 
-/*Distribución de las tarjetas*/
+/* Distribución de las tarjetas */
 .idea-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -36,29 +35,38 @@ Distribución BENTO con CSS Grid
     gap: 20px;
 }
 
-/*Estilo general*/
+/* Estilo general */
 .idea-card {
     padding: 30px;
     border-radius: 15px;
+    border: 1px solid #34346b;
+    background-color: #111127;
+    transition: 0.3s ease;
 }
 
-/*Posición de cada tarjeta*/
+.idea-card:hover {
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px #00d9ff22;
+    transform: translateY(-3px);
+}
+
+/* Posición de cada tarjeta */
 .idea-origin {
     grid-column: 1;
     grid-row: 1;
-    background-color: bisque;
+    background-color: #15152e;
 }
 
 .idea-problem {
     grid-column: 1;
     grid-row: 2;
-    background-color: lightblue;
+    background-color: #121d35;
 }
 
 .idea-inspiration {
     grid-column: 2;
     grid-row: 1 / 3;
-    background-color: burlywood;
+    background-color: #21152f;
 }
 
 .idea-inspiration img {
@@ -74,37 +82,46 @@ SECCIÓN 02 - FUNCIONAMIENTO
 Distribución con Flexbox
 */
 
-/*Título*/
+/* Título */
 .function-title {
     text-align: center;
     margin-bottom: 35px;
 }
 
-/*Descripción general*/
+/* Descripción general */
 .function-description {
-    background-color: #e8edf2;
+    background-color: #15152e;
     padding: 25px;
     border-radius: 12px;
     margin-bottom: 25px;
+    border-left: 4px solid #ff35c8;
 }
 
-/*Etapas del funcionamiento*/
+/* Etapas del funcionamiento */
 .function-steps {
     display: flex;
     gap: 20px;
 }
 
-/*Cada etapa*/
+/* Cada etapa */
 .function-step {
     flex: 1;
     padding: 25px;
-    background-color: #dce9f4;
+    background-color: #121d35;
+    border: 1px solid #283c68;
     border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.function-step:hover {
+    border-color: #ff35c8;
+    box-shadow: 0 0 15px #ff35c822;
 }
 
 .function-step span {
     font-size: 28px;
     font-weight: bold;
+    color: #ff35c8;
 }
 
 
@@ -113,27 +130,34 @@ SECCIÓN 03 - MATERIALES
 Distribución con CSS Grid
 */
 
-/*Título*/
+/* Título */
 .materials-title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-/*Cuadrícula de materiales*/
+/* Cuadrícula de materiales */
 .materials-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 
-/*Tarjetas*/
+/* Tarjetas */
 .materials-card {
     padding: 25px;
-    background-color: #f5e6d5;
+    background-color: #15152e;
+    border: 1px solid #34346b;
     border-radius: 12px;
+    transition: 0.3s ease;
 }
 
-/*Imagen de materiales*/
+.materials-card:hover {
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px #00d9ff22;
+}
+
+/* Imagen de materiales */
 .materials-image img {
     width: 100%;
     height: 100%;
@@ -148,13 +172,13 @@ SECCIÓN 04 - GALERÍA
 Flexbox con flex-wrap
 */
 
-/*Título*/
+/* Título */
 .gallery-title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-/*Distribución de las fotografías*/
+/* Distribución de las fotografías */
 .gallery-grid {
     display: flex;
     flex-wrap: wrap;
@@ -162,12 +186,20 @@ Flexbox con flex-wrap
     justify-content: center;
 }
 
-/*Imágenes*/
+/* Imágenes */
 .gallery-grid img {
     width: 250px;
     height: 200px;
     object-fit: cover;
     border-radius: 12px;
+    border: 1px solid #34346b;
+    transition: 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.04);
+    border-color: #ff35c8;
+    box-shadow: 0 0 15px #ff35c844;
 }
 
 
@@ -176,35 +208,43 @@ SECCIÓN 05 - TUTORIAL
 Pasos organizados verticalmente
 */
 
-/*Título*/
+/* Título */
 .tutorial-title {
     text-align: center;
     margin-bottom: 35px;
 }
 
-/*Cada paso*/
+/* Cada paso */
 .tutorial-step {
     display: flex;
     align-items: center;
     gap: 25px;
     margin-bottom: 30px;
     padding: 20px;
-    background-color: #eee7f4;
+    background-color: #15152e;
+    border: 1px solid #34346b;
     border-radius: 12px;
+    transition: 0.3s ease;
 }
 
-/*Número del paso*/
+.tutorial-step:hover {
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px #00d9ff22;
+}
+
+/* Número del paso */
 .tutorial-number {
     font-size: 30px;
     font-weight: bold;
+    color: #ff35c8;
 }
 
-/*Texto*/
+/* Texto */
 .tutorial-text {
     flex: 1;
 }
 
-/*Imagen*/
+/* Imagen */
 .tutorial-image {
     width: 30%;
 }
@@ -222,47 +262,58 @@ SECCIÓN 06 - CÓDIGO
 Contenido centrado
 */
 
-/*Título*/
+/* Título */
 .code-title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-/*Contenido*/
+/* Contenido */
 .code-content {
     max-width: 800px;
     margin: auto;
 }
 
-/*Descripción*/
+/* Descripción */
 .code-description {
     text-align: center;
 }
 
-/*Ejemplo de código*/
+/* Ejemplo de código */
 .code-example {
     margin: 25px 0;
 }
 
 .code-example pre {
-    background-color: #252a34;
-    color: white;
+    background-color: #0d0d20;
+    color: #00d9ff;
+    border: 1px solid #34346b;
+    box-shadow: 0 0 15px #00d9ff11;
 }
 
-/*Enlaces*/
+/* Enlaces */
 .code-links {
     text-align: center;
     padding: 25px;
-    background-color: #e1ebeb;
+    background-color: #15152e;
+    border: 1px solid #34346b;
     border-radius: 12px;
 }
 
 .code-links a {
     display: inline-block;
     padding: 12px 20px;
-    background-color: #8caeae;
+    background-color: #ff35c8;
     color: white;
     border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.code-links a:hover {
+    background-color: #d91ba5;
+    box-shadow: 0 0 15px #ff35c866;
+    transform: translateY(-2px);
 }
 
 
@@ -271,21 +322,22 @@ SECCIÓN 07 - APRENDIZAJE
 Diseño editorial con texto
 */
 
-/*Título*/
+/* Título */
 .learning-title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-/*Contenido*/
+/* Contenido */
 .learning-content {
     max-width: 750px;
     margin: auto;
 }
 
-/*Separación de preguntas*/
+/* Separación de preguntas */
 .learning-content h3 {
     margin-top: 30px;
+    color: #ff69d2;
 }
 
 
@@ -294,33 +346,36 @@ SECCIÓN 08 - MEJORAS
 Comparación en dos columnas
 */
 
-/*Título*/
+/* Título */
 .improvements-title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-/*Distribución*/
+/* Distribución */
 .improvements-grid {
     display: flex;
     gap: 20px;
 }
 
-/*Bloques*/
+/* Bloques */
 .improvement-before,
 .improvement-after {
     flex: 1;
     padding: 30px;
     border-radius: 12px;
+    border: 1px solid #34346b;
 }
 
 .improvement-before {
-    background-color: #e9e4d5;
+    background-color: #21152f;
 }
 
 .improvement-after {
-    background-color: #dce9f4;
+    background-color: #121d35;
+    border-color: #00aacc;
 }
+
 
 /*
 ADAPTACIÓN A CELULARES
@@ -328,7 +383,7 @@ ADAPTACIÓN A CELULARES
 
 @media (max-width: 768px) {
 
-    /*Encabezado*/
+    /* Encabezado */
     header {
         flex-direction: column;
         gap: 15px;
@@ -339,7 +394,7 @@ ADAPTACIÓN A CELULARES
         justify-content: center;
     }
 
-    /*Introducción*/
+    /* Introducción */
     #intro {
         flex-direction: column;
     }
@@ -349,12 +404,12 @@ ADAPTACIÓN A CELULARES
         width: 100%;
     }
 
-    /*Funcionamiento*/
+    /* Funcionamiento */
     .function-steps {
         flex-direction: column;
     }
 
-    /*Tutorial*/
+    /* Tutorial */
     .tutorial-step {
         flex-direction: column;
         align-items: flex-start;
@@ -364,7 +419,7 @@ ADAPTACIÓN A CELULARES
         width: 100%;
     }
 
-    /*Mejoras*/
+    /* Mejoras */
     .improvements-grid {
         flex-direction: column;
     }
@@ -372,12 +427,12 @@ ADAPTACIÓN A CELULARES
 
 @media (max-width: 480px) {
 
-    /*Espaciado*/
+    /* Espaciado */
     section {
         padding: 20px;
     }
 
-    /*Idea*/
+    /* Idea */
     .idea-grid {
         grid-template-columns: 1fr;
         grid-template-rows: auto;
@@ -390,12 +445,12 @@ ADAPTACIÓN A CELULARES
         grid-row: auto;
     }
 
-    /*Materiales*/
+    /* Materiales */
     .materials-grid {
         grid-template-columns: 1fr;
     }
 
-    /*Galería*/
+    /* Galería */
     .gallery-grid img {
         width: 100%;
     }
